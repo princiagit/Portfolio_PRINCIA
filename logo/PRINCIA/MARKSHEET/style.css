@@ -1,0 +1,56 @@
+body{
+   background-image: url(rainbowbg.jpg);
+   background-size: 350px;
+}
+
+/* .maincnt{
+  background-image: url(logo.png);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size:20%;
+} */
+
+.title {
+  color: #70106b;
+  margin-bottom: 0px;
+}
+
+.subhead {
+  margin-top: 0px;
+  color:rgb(241, 10, 10);
+}
+
+.degree {
+   margin-top: 0;
+   margin-bottom: 0;
+}
+.grade {
+   margin-top: 0;
+   margin-bottom: 0;
+   color:red;
+   font-family:Calibri;
+}
+.box{
+  border:2px solid black;
+  padding:20px;
+}
+.image{
+  margin-left:725px;
+}
+.words{
+  margin-left:0px;
+  color: rgb(5, 5, 97);
+}
+.content{
+  font-family: Arial, Helvetica, sans-serif;
+}
+*{
+  padding:1px;
+}
+.centre{
+  text-align: center;
+}
+
+/* .result{
+  border:1px solid black;
+} */
